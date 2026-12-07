@@ -19,5 +19,5 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/SEU-PERFIL"><img src="https://img.shields.io/badge/LinkedIn-e75480?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:mclarasenaa@gmail.com"><img src="https://img.shields.io/badge/Email-e75480?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:mclarasenaa@gmail.com"><img src="https://img.shields.io/badge/Email-e75480?style=for-the-badge" alt="Email" /></a>
 </p>
