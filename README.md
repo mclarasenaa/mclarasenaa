@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mclarasenaa&show_icons=true&hide_border=true&title_color=e75480&icon_color=e75480&text_color=555555&bg_color=00000000" alt="Maria Clara's GitHub stats" />
+  <img src="https://ghchart.rshah.org/e75480/mclarasenaa" alt="Maria Clara's contributions" />
 </p>
 
 <p align="center">
